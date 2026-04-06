@@ -1,0 +1,22 @@
+{
+  "name": "undici-libp2p-websocket-repro",
+  "version": "1.0.0",
+  "description": "Reproduction case for libp2p/js-libp2p#3438 - undici v8.x breaks libp2p WebSocket Secure transport",
+  "type": "module",
+  "scripts": {
+    "repro:ws": "node index.js",
+    "repro:wss": "node index-wss.js",
+    "repro:ws:debug": "set DEBUG=libp2p:*&& node index.js",
+    "repro:wss:debug": "set DEBUG=libp2p:*&& node index-wss.js",
+    "test:h2": "node test-h2.js",
+    "test:import-only": "node test-import-only.js"
+  },
+  "dependencies": {
+    "@chainsafe/libp2p-noise": "^17.0.0",
+    "@chainsafe/libp2p-yamux": "^8.0.1",
+    "@libp2p/websockets": "^10.1.7",
+    "libp2p": "^3.1.7",
+    "selfsigned": "^2.4.1",
+    "undici": "^8.0.2"
+  }
+}
